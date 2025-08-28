@@ -1,0 +1,2 @@
+# FinanZap
+Inicializando o projeto.
